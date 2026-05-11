@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Dashboard</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style2.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <h1>Subjects Attendance Dashboard</h1>
+
+    <!-- Cards -->
+    <div class="cards">
+
+        <div class="card">
+            <p>Total Subjects</p>
+            <span id="totalSubjects"></span>
+        </div>
+
+        <div class="card present">
+            <p>Total Present</p>
+            <span id="totalPresent"></span>
+        </div>
+
+        <div class="card absent">
+            <p>Total Absent</p>
+            <span id="totalAbsent"></span>
+        </div>
+
+    </div>
+
+    <!-- Charts -->
+    <div class="charts-container">
+
+        <!-- Bar Chart -->
+        <div class="chart-box">
+            <canvas id="attendanceChart"></canvas>
+        </div>
+
+        <!-- Pie Chart -->
+        <div class="chart-box pie-box">
+            <canvas id="pieChart"></canvas>
+        </div>
+
+    </div>
+
+    <!-- Search -->
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search Subject...">
+    </div>
+
+    <!-- Table -->
+    <table id="subjectsTable">
+
+        <tr>
+            <th>Code</th>
+            <th>Subject Name</th>
+            <th>Present</th>
+            <th>Absent</th>
+            <th>Actions</th>
+        </tr>
+
+    </table>
+
+    <!-- JS -->
+    <script src="script2.js"></script>
+
+</body>
+
+</html>
